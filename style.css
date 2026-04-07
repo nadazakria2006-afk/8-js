@@ -1,0 +1,32 @@
+body {
+    background-color: #24353f;
+    font-family: 'Titillium Web', sans-serif;}
+
+section {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+h1 {
+        color: #17a2b8;
+        font-weight: 500;
+        line-height: 1.2;
+}
+
+::placeholder {
+    color: white !important;
+    font-weight: 300;
+}
+
+.submit {
+    border-color: #17a2b8;
+    color: #17a2b8;
+}
+
+
+.btn-outline-info {
+        --bs-btn-hover-color: white;
+}
+
+.text-decoration-none:hover {
+    text-decoration: underline !important;
+}

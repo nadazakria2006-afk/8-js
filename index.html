@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body class="bg-dark text-white">
+    <div class="container w-50">
+      <section class="text-center my-5">
+        <h1 class="pt-5 fw-medium">Smart Login System</h1>
+        <form class="px-5 pt-3" novalidate>
+          <!-- Email -->
+          <input
+            type="text"
+            class="form-control bg-transparent opacity-75 text-white email"
+            placeholder="Enter your email"
+            id="user-email"
+          />
+          <span class="error-message email-error text-danger small"></span>
+
+          <!-- Password -->
+          <input
+            type="password"
+            class="form-control bg-transparent my-3 opacity-75 password"
+            placeholder="Enter your password"
+            id="password"
+          />
+          <span class="error-message password-error text-danger small"></span>
+
+          <!-- Success message -->
+          <span class="success text-success small d-block mt-2"></span>
+
+          <button class="btn btn-outline-info w-100 my-3">Login</button>
+        </form>
+
+        <p class="pb-5 text-white fs-6">
+          Don’t have an account?
+          <a href="./signUp.html" target="_blank" class="sign-up text-white text-decoration-none">Sign Up</a>
+        </p>
+      </section>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
